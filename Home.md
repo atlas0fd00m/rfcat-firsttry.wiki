@@ -14,9 +14,9 @@ to get the latest source code (and all the goodies that come with it), using Mer
 ````
 $ hg clone https://bitbucket.org/atlas0fd00m/rfcat
 ````
-[Supported Dongles]: http://bitbucket.org/atlas0fd00m/rfcat/wiki/SupportedDongles
-[Testimonials]: http://bitbucket.org/atlas0fd00m/rfcat/wiki/Testimonials
-[PKTLEN]: http://bitbucket.org/atlas0fd00m/rfcat/wiki/PKTLEN
-[BuildingTheProject]: http://bitbucket.org/atlas0fd00m/rfcat/wiki/BuildingTheProject
-[CC1111]: http://bitbucket.org/atlas0fd00m/rfcat/wiki/CC1111
-[Contributing]: http://bitbucket.org/atlas0fd00m/rfcat/wiki/Contributing
+[Supported Dongles]: http://github.com/atlas0fd00m/rfcat/wiki/SupportedDongles
+[Testimonials]: http://github.com/atlas0fd00m/rfcat/wiki/Testimonials
+[PKTLEN]: http://github.com/atlas0fd00m/rfcat/wiki/PKTLEN
+[BuildingTheProject]: http://github.com/atlas0fd00m/rfcat/wiki/BuildingTheProject
+[CC1111]: http://github.com/atlas0fd00m/rfcat/wiki/CC1111
+[Contributing]: http://github.com/atlas0fd00m/rfcat/wiki/Contributing
