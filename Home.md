@@ -12,7 +12,7 @@ Wiki includes:
 
 to get the latest source code (and all the goodies that come with it), using Mercurial:
 ````
-$ hg clone https://bitbucket.org/atlas0fd00m/rfcat
+$ hg clone https://github.com/atlas0fd00m/rfcat
 ````
 [Supported Dongles]: http://github.com/atlas0fd00m/rfcat/wiki/SupportedDongles
 [Testimonials]: http://github.com/atlas0fd00m/rfcat/wiki/Testimonials
